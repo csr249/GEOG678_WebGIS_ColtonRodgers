@@ -1,11 +1,11 @@
-# Lab 6 – Advanced JavaScript Mapping
+# Lab 6 - Advanced JavaScript Mapping
 
-**Course:** GEOG 678 – Web GIS  
+**Course:** GEOG 678 - Web GIS  
 **University:** Texas A&M University
 
 ## Overview
 
-The purpose of this lab is to expand upon introductory JavaScript web mapping concepts by developing more advanced interactive mapping applications. This lab provides additional experience working with web mapping tutorials, geographic data, and custom map development.
+The purpose of this lab is to expand upon introductory JavaScript web mapping concepts by developing more advanced interactive mapping applications.
 
 ## Objectives
 
@@ -20,53 +20,48 @@ The purpose of this lab is to expand upon introductory JavaScript web mapping co
 
 Two tutorials introduce additional techniques for developing interactive web maps.
 
-### Tutorial 1 – Advanced Web Mapping
+### Tutorial 1 - Using GeoJSON with Leaflet
 
-The first tutorial introduces advanced JavaScript mapping techniques and demonstrates their application in an interactive web map.
+Created a Leaflet map centered on Denver, Colorado, displaying GeoJSON point, line, and polygon features. The map includes a point at Coors Field, a demonstration line, and a demonstration polygon. Each feature has a popup. The code also demonstrates feature styling and filtering.
 
-**HTML File:** 
+**HTML File:** [Tutorial1GeoJSON.html](Tutorial1GeoJSON.html)
 
+**Screenshot:**
 
+![Tutorial 1 - GeoJSON point, line, and polygon map](Tutorial_1.png)
 
-### Tutorial 2 – Advanced Web Mapping
+### Tutorial 2 - Interactive Choropleth Map
 
-The second tutorial expands on the concepts introduced in the first exercise and demonstrates additional web mapping functionality.
+Created a choropleth map displaying U.S. population density using external GeoJSON data. States are colored by density and highlighted when hovered over. An information control displays the selected state's name and density, clicking a state zooms to its boundaries, and a legend explains the colors.
 
-**HTML File:** 
+**HTML File:** [Tutorial2Choropleth.html](Tutorial2Choropleth.html)
 
+**Data File:** [us-states.js](us-states.js)
 
+**Screenshot:**
+
+![Tutorial 2 - Choropleth map](Tutorial_2.png)
 
 ## Custom JavaScript Web Map
 
-The final exercise involves developing a custom web map using the techniques introduced in the tutorials.
+The final exercise involves developing a custom web map using the techniques introduced in the tutorials. The map is centered on the Texas A&M University campus and displays external building GeoJSON data in maroon. Hovering over a building highlights it and displays its name and abbreviation in an information control. Moving the mouse away resets the building's style, and clicking a building zooms to it.
 
-**HTML File:** 
+**HTML File:** [Custom_Map.html](Custom_Map.html)
+
+**Data File:** [tamubuildings.js](tamubuildings.js)
 
 ### Custom Web Map Screenshot
 
 The screenshot below documents the completed custom JavaScript web map displayed in a browser.
 
-
-
-## Lab Activities
-
-1. Reviewed the advanced JavaScript mapping instructions.
-2. Completed two interactive web mapping tutorials.
-3. Incorporated the provided geographic data into the mapping exercises.
-4. Developed a custom JavaScript web map.
-5. Tested the web mapping applications in a browser.
-6. Captured screenshots of all three web maps.
-7. Uploaded the HTML files and screenshots to GitHub.
+![Custom TAMU Map - Campus buildings and building information](Custom_Map.png)
 
 ## Deliverables
 
 - Two tutorial HTML files
 - One custom web map HTML file
+- Supporting JavaScript data files
 - Two tutorial screenshots
 - One custom web map screenshot
 - GitHub README documentation
-- Link to the Lab_06 GitHub folder submitted through Canvas
-
-## Conclusion
-
-This lab builds upon introductory JavaScript web mapping concepts by exploring more advanced techniques for developing interactive geographic applications. The exercises provide experience working with geographic data, customizing web maps, and organizing web development projects through GitHub.
+- Link to the Lab_06 GitHub folder for submission through Canvas
