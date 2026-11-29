@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 6 Tutorial 1 - Using GeoJSON with Leaflet</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <style>
+        #mapid {
+            height: 600px;
+            width: 800px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="mapid"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+        // Set up the map
+        var map = L.map('mapid').setView([39.750, -104.998], 14);
+
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(map);
+
+        // Point - Coors Field
+        var myPoint = {
+            "type": "Feature",
+            "properties": {
+                "name": "Coors Field",
+                "amenity": "Baseball Stadium",
+                "popupContent": "This is where the Rockies play!",
+                "show_on_map": true
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [-104.99404, 39.75621]
+            }
+        };
+
+        // Line - demonstration coordinates in Denver
+        var myLines = {
+            "type": "Feature",
+            "properties": {
+                "name": "Example Line",
+                "popupContent": "This is a GeoJSON LineString."
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [-105.006, 39.754],
+                    [-105.001, 39.750],
+                    [-104.996, 39.746],
+                    [-104.991, 39.742]
+                ]
+            }
+        };
+
+        // Polygon - demonstration area in Denver
+        var myPolys = {
+            "type": "Feature",
+            "properties": {
+                "name": "Example Polygon",
+                "popupContent": "This is a GeoJSON Polygon."
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [[
+                    [-105.013, 39.750],
+                    [-105.006, 39.750],
+                    [-105.004, 39.746],
+                    [-105.011, 39.744],
+                    [-105.013, 39.750]
+                ]]
+            }
+        };
+
+        // Popup function for each GeoJSON feature
+        function onEachFeature(feature, layer) {
+            if (feature.properties && feature.properties.popupContent) {
+                layer.bindPopup(
+                    "<b>" + feature.properties.name + "</b><br>" +
+                    feature.properties.popupContent
+                );
+            }
+        }
+
+        // Orange point style
+        var geojsonMarkerOptions = {
+            radius: 8,
+            fillColor: "#ff7800",
+            color: "#000",
+            weight: 1,
+            opacity: 1,
+            fillOpacity: 0.8
+        };
+
+        // Add the point
+        L.geoJSON(myPoint, {
+            pointToLayer: function(feature, latlng) {
+                return L.circleMarker(latlng, geojsonMarkerOptions);
+            },
+
+            filter: function(feature) {
+                return feature.properties.show_on_map;
+            },
+
+            onEachFeature: onEachFeature
+        }).addTo(map);
+
+        // Add the blue line
+        L.geoJSON(myLines, {
+            style: {
+                color: "#3388ff",
+                weight: 4,
+                opacity: 1
+            },
+
+            onEachFeature: onEachFeature
+        }).addTo(map);
+
+        // Add the green polygon
+        L.geoJSON(myPolys, {
+            style: {
+                color: "#70a800",
+                weight: 2,
+                fillColor: "#a8e600",
+                fillOpacity: 0.5
+            },
+
+            onEachFeature: onEachFeature
+        }).addTo(map);
+
+    </script>
+</body>
+</html>
