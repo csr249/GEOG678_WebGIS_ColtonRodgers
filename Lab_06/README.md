@@ -22,7 +22,7 @@ Two tutorials introduce additional techniques for developing interactive web map
 
 ### Tutorial 1 - Using GeoJSON with Leaflet
 
-Created a Leaflet map centered on Denver, Colorado, displaying GeoJSON point, line, and polygon features. The map includes a point at Coors Field, a demonstration line, and a demonstration polygon. Each feature has a popup. The code also demonstrates feature styling and filtering.
+Created a Leaflet map centered on Denver, Colorado, displaying GeoJSON point, line, and polygon features. The map includes a point at Coors Field, an example line, and a example polygon. Each feature has a popup.
 
 **HTML File:** [Tutorial1GeoJSON.html](Tutorial1GeoJSON.html)
 
@@ -42,7 +42,7 @@ Created a choropleth map displaying U.S. population density using external GeoJS
 
 ![Tutorial 2 - Choropleth map](Tutorial_2.png)
 
-## Custom JavaScript Web Map
+## Custom Web Map
 
 The final exercise involves developing a custom web map using the techniques introduced in the tutorials. The map is centered on the Texas A&M University campus and displays external building GeoJSON data in maroon. Hovering over a building highlights it and displays its name and abbreviation in an information control. Moving the mouse away resets the building's style, and clicking a building zooms to it.
 
@@ -52,7 +52,7 @@ The final exercise involves developing a custom web map using the techniques int
 
 ### Custom Web Map Screenshot
 
-The screenshot below documents the completed custom JavaScript web map displayed in a browser.
+The screenshot below documents the completed custom web map.
 
 ![Custom TAMU Map - Campus buildings and building information](Custom_Map.png)
 
