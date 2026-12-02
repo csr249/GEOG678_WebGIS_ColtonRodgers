@@ -1,67 +1,69 @@
-# Lab 7 – ArcGIS StoryMaps
+# Lab 7 - ArcGIS StoryMaps
 
-**Course:** GEOG 678 – Web GIS  
+**Course:** GEOG 678 - Web GIS  
 **University:** Texas A&M University
 
 ## Overview
 
-The purpose of this lab is to gain experience developing interactive geographic narratives using ArcGIS StoryMaps. This lab introduces the process of combining maps, text, images, and other multimedia elements to communicate geographic information through web-based storytelling.
+The purpose of this lab is to gain experience developing interactive geographic narratives using ArcGIS StoryMaps.
 
 ## Objectives
 
 - Become familiar with ArcGIS StoryMaps.
 - Create interactive geographic narratives.
+- Incorporate 3D geographic data into a StoryMap.
 - Integrate maps, text, and multimedia content.
 - Publish and share web-based StoryMaps.
 - Document completed StoryMaps using GitHub.
 
-## ArcGIS StoryMaps
+## ArcGIS StoryMap
 
-This lab involves creating two StoryMaps using ArcGIS StoryMaps.
+This lab involves creating an interactive 3D StoryMap showcasing prominent landmarks across the Texas A&M University campus.
 
-### StoryMap 1
+**StoryMap Title:** Exploring Texas A&M: A Campus Tour Guide
 
-The first StoryMap demonstrates the use of interactive mapping and narrative content to communicate geographic information.
+**StoryMap Link:**
 
-**StoryMap Title:**
+[View Published 3D StoryMap](https://storymaps.arcgis.com/stories/61dfd7cd1a674575b26a2dc513d83e92)
 
-**StoryMap Link:** 
+## StoryMap Screenshots
 
-### StoryMap 1 Screenshot
+The following screenshots document the three campus locations featured in the completed 3D StoryMap.
 
+### Kyle Field
 
+Kyle Field represents the university's strong athletic traditions and school spirit.
 
-### StoryMap 2
+![Kyle Field](./Kyle_Field.png)
 
-The second StoryMap provides additional experience developing and publishing an interactive geographic narrative.
+### Albritton Bell Tower
 
-**StoryMap Title:** 
+The Albritton Bell Tower is a prominent architectural landmark that contributes to the university's visual identity.
 
-**StoryMap Link:** 
+![Albritton Bell Tower](./Albritton_Tower.png)
 
-### StoryMap 2 Screenshot
+### Bonfire Memorial
 
+The Bonfire Memorial commemorates the Aggies affected by the 1999 Bonfire collapse and represents the unity and enduring spirit of the Texas A&M community.
 
+![Bonfire Memorial](./Bonfire_Memorial.png)
 
 ## Lab Activities
 
-1. Reviewed the ArcGIS StoryMaps instructions.
-2. Created two interactive StoryMaps.
-3. Incorporated geographic maps and supporting narrative content.
-4. Published and shared both StoryMaps.
-5. Opened the completed StoryMaps in a web browser.
-6. Captured a screenshot of each StoryMap.
-7. Uploaded the screenshots and StoryMap links to GitHub.
+1. Reviewed the ArcGIS StoryMaps lab instructions.
+2. Selected a theme for the campus StoryMap.
+3. Collected photographs and supporting information.
+4. Incorporated TAMU 3D GIS data into an interactive web scene.
+5. Developed a StoryMap featuring three campus locations.
+6. Added descriptive text, photographs, and source references.
+7. Published the completed ArcGIS StoryMap.
+8. Captured screenshots of the three campus locations.
+9. Uploaded the screenshots and StoryMap link to GitHub.
 
 ## Deliverables
 
-- Link to StoryMap 1
-- Link to StoryMap 2
-- Screenshot of StoryMap 1
-- Screenshot of StoryMap 2
+- One published 3D ArcGIS StoryMap
+- Three StoryMap screenshots
+- Published StoryMap link
 - GitHub README documentation
 - Link to the Lab_07 GitHub folder submitted through Canvas
-
-## Conclusion
-
-This lab introduces ArcGIS StoryMaps as a platform for communicating geographic information through interactive storytelling. The exercises demonstrate how maps, narrative text, and multimedia elements can be combined to present geographic topics in an accessible web-based format.
