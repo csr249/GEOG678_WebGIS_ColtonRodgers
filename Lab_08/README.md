@@ -1,54 +1,52 @@
-# Lab 8 – Interactive Charts
+# Lab 8 - Interactive Charts and Dashboard Development
 
-**Course:** GEOG 678 – Web GIS  
+**Course:** GEOG 678 - Web GIS  
 **University:** Texas A&M University
 
 ## Overview
 
-The purpose of this lab is to gain experience developing interactive web-based data visualizations using ArcGIS Dashboards, D3.js, and Highcharts. This lab introduces techniques for displaying geographic and statistical information through interactive dashboards and charts.
+The purpose of this lab is to gain experience developing interactive web-based data visualizations using ArcGIS Dashboards, D3, and Highcharts.
 
 ## Objectives
 
 - Create an interactive ArcGIS Dashboard.
-- Develop web-based charts using D3.js.
+- Develop web-based charts using D3.html.
 - Create interactive charts using Highcharts.
 - Integrate HTML and JavaScript for data visualization.
 - Publish and share interactive web applications.
 - Document project results using GitHub.
 
-## Part 1 – ArcGIS Operations Dashboard
+## Part 1 - ArcGIS Operations Dashboard
 
-The first exercise involves creating an interactive dashboard using ArcGIS Dashboards.
+The first exercise involves creating an interactive dashboard using ArcGIS Dashboards to display operational and geographic information.
 
-The tutorial focuses on developing a real-time snowplow monitoring dashboard to display operational and geographic information.
+**Dashboard Name:** Adult Obesity Rate (2020)
 
-**Dashboard Name:** Real-Time Snowplow Dashboard
-
-**Dashboard Link:** 
+**Dashboard Link:** [View Dashboard](https://tamu.maps.arcgis.com/apps/dashboards/9098fb82cb0a49248cfc8b9d3193932f#)
 
 ### Dashboard Screenshot
 
+![Dashboard Screenshot](./Dashboard_Image.png)
 
-
-## Part 2 – D3.js Interactive Charts
+## Part 2 - D3.js Interactive Charts
 
 The second exercise introduces D3.js, a JavaScript library used to create dynamic and interactive data visualizations.
 
-**HTML File:** 
+**HTML File:** [D3.html](./D3.html)
 
 ### D3.js Screenshot
 
+![D3.js Screenshot](./D3_Image.png)
 
-
-## Part 3 – Highcharts Interactive Charts
+## Part 3 - Highcharts Interactive Charts
 
 The third exercise involves creating an interactive chart using Highcharts, a JavaScript charting library.
 
-**HTML File:** 
+**HTML File:** [High_Charts.html](./High_Charts.html)
 
 ### Highcharts Screenshot
 
-
+![Highcharts Screenshot](./High_Charts_Image.png)
 
 ## Lab Activities
 
@@ -63,14 +61,8 @@ The third exercise involves creating an interactive chart using Highcharts, a Ja
 ## Deliverables
 
 - One published ArcGIS Operations Dashboard link
-- D3.html file
-- HighCharts.html file
-- Screenshot of the ArcGIS Dashboard
-- Screenshot of the D3.js chart
-- Screenshot of the Highcharts chart
-- GitHub README documentation
-- Link to the Lab_08 GitHub folder submitted through Canvas
-
-## Conclusion
-
-This lab provides experience developing interactive web-based visualizations using ArcGIS Dashboards, D3.js, and Highcharts. The exercises demonstrate how geographic and statistical information can be presented through interactive dashboards and charts to support data exploration and communication.
+- [D3.html](./D3.html)
+- [High_Charts.html](./High_Charts.html)
+- [ArcGIS Dashboard Screenshot](./Dashboard_Image.png)
+- [D3.js Screenshot](./D3_Image.png)
+- [Highcharts Screenshot](./High_Charts_Image.png)
