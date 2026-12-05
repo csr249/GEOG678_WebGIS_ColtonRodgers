@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>College Station Weekly Temperature Forecast</title>
+
+    <!-- Import D3.js -->
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            text-align: center;
+        }
+
+        svg {
+            display: block;
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>College Station Weekly Temperature Forecast</h2>
+
+    <div id="chart"></div>
+
+    <script>
+
+        // Temperature data
+        const data = [
+            {day: "Sat", high: 82, low: 67},
+            {day: "Sun", high: 81, low: 59},
+            {day: "Mon", high: 81, low: 50},
+            {day: "Tue", high: 70, low: 47},
+            {day: "Wed", high: 77, low: 51},
+            {day: "Thu", high: 78, low: 60},
+            {day: "Fri", high: 79, low: 66},
+            {day: "Sat", high: 80, low: 66}
+        ];
+
+        // Define chart dimensions
+        const margin = {
+            top: 30,
+            right: 40,
+            bottom: 90,
+            left: 70
+        };
+
+        const width = 850 - margin.left - margin.right;
+        const height = 450 - margin.top - margin.bottom;
+
+        // Create the SVG chart
+        const svg = d3.select("#chart")
+            .append("svg")
+            .attr("viewBox", "0 0 850 450")
+            .attr("width", 850)
+            .attr("height", 450)
+            .append("g")
+            .attr("transform",
+                `translate(${margin.left},${margin.top})`);
+
+        // Create the horizontal scale
+        const x = d3.scalePoint()
+            .domain(d3.range(data.length))
+            .range([0, width])
+            .padding(0.3);
+
+        // Create the vertical scale
+        const y = d3.scaleLinear()
+            .domain([40, 90])
+            .range([height, 0]);
+
+        // Add horizontal gridlines
+        svg.append("g")
+            .call(d3.axisLeft(y)
+                .ticks(10)
+                .tickSize(-width)
+                .tickFormat(""))
+            .call(g => g.select(".domain").remove())
+            .call(g => g.selectAll("line")
+                .attr("stroke", "#dddddd"));
+
+        // Add X-axis
+        svg.append("g")
+            .attr("transform", `translate(0,${height})`)
+            .call(d3.axisBottom(x)
+                .tickFormat(i => data[i].day));
+
+        // Add Y-axis
+        svg.append("g")
+            .call(d3.axisLeft(y));
+
+        // Add Y-axis title
+        svg.append("text")
+            .attr("transform", "rotate(-90)")
+            .attr("x", -height / 2)
+            .attr("y", -48)
+            .attr("text-anchor", "middle")
+            .text("Temperature (°F)");
+
+        // Create the temperature lines
+        const highLine = d3.line()
+            .x((d, i) => x(i))
+            .y(d => y(d.high));
+
+        const lowLine = d3.line()
+            .x((d, i) => x(i))
+            .y(d => y(d.low));
+
+        // Plot highest temperatures
+        svg.append("path")
+            .datum(data)
+            .attr("fill", "none")
+            .attr("stroke", "steelblue")
+            .attr("stroke-width", 2.5)
+            .attr("d", highLine);
+
+        // Plot lowest temperatures
+        svg.append("path")
+            .datum(data)
+            .attr("fill", "none")
+            .attr("stroke", "darkorange")
+            .attr("stroke-width", 2.5)
+            .attr("d", lowLine);
+
+        // Add temperature markers and hover information
+        function addMarkers(field, color, offset) {
+
+            svg.selectAll("." + field)
+                .data(data)
+                .join("circle")
+                .attr("class", field)
+                .attr("cx", (d, i) => x(i))
+                .attr("cy", d => y(d[field]))
+                .attr("r", 5)
+                .attr("fill", color)
+                .append("title")
+                .text(d => `${d.day}: ${d[field]} °F`);
+
+            // Display temperature values
+            svg.selectAll("." + field + "-label")
+                .data(data)
+                .join("text")
+                .attr("class", field + "-label")
+                .attr("x", (d, i) => x(i))
+                .attr("y", d => y(d[field]) + offset)
+                .attr("text-anchor", "middle")
+                .attr("font-size", "12px")
+                .text(d => d[field]);
+        }
+
+        addMarkers("high", "steelblue", -12);
+        addMarkers("low", "darkorange", 20);
+
+        // Create chart legend
+        const legend = svg.append("g")
+            .attr("transform",
+                `translate(${width / 2 - 110},${height + 50})`);
+
+        legend.append("rect")
+            .attr("width", 15)
+            .attr("height", 15)
+            .attr("fill", "steelblue");
+
+        legend.append("text")
+            .attr("x", 22)
+            .attr("y", 12)
+            .text("Highest");
+
+        legend.append("rect")
+            .attr("x", 120)
+            .attr("width", 15)
+            .attr("height", 15)
+            .attr("fill", "darkorange");
+
+        legend.append("text")
+            .attr("x", 142)
+            .attr("y", 12)
+            .text("Lowest");
+
+    </script>
+
+</body>
+
+</html>
